@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEC Signup</title>
+    <link rel="stylesheet" href="CSS/navbar.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="img/logo2.png" type="image/png">
+</head>
+<style>
+    /* signup */
+    .signup-table {
+        display: flex;
+        justify-content: center;
+        margin-top: 100px;
+    }
+
+    .signup-form {
+        width: 100%;
+        max-width: 400px;
+        padding: 30px;
+        border: 2px solid #f9bb20;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo-img {
+        width: 80px;
+        margin-bottom: 20px;
+    }
+
+    .title {
+        margin-bottom: 20px;
+        font-size: 24px;
+    }
+
+    .subtitle {
+        margin-bottom: 20px;
+        color: #666;
+    }
+
+    .input {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        box-sizing: border-box;
+    }
+
+    .btn-signup {
+        width: 100%;
+        padding: 15px;
+        background-color: #f9bb20;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 1.2rem;
+        font-weight: bold;
+        cursor: pointer;
+        margin-bottom: 15px;
+    }
+
+    .login-footer {
+        font-size: 14px;
+        color: #6c757d;
+    }
+
+    .login-footer a {
+        color: #f9bb20;
+        text-decoration: none;   
+    }
+
+    @media (max-width:900px) {
+        .signup-table {
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+    }
+</style>
+
+<body>
+    <header>
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="navbar-title">
+                    <span class="mec">MEC</span>
+                    <span class="dict">Dictionary</span>
+                </div>
+
+                <div class="nav-menu">
+                    <ul class="nav-list">
+                        <li><a class="nav-link active" href="index.html">Home</a></li>
+                        <li><a class="nav-link" href="words.html">Words</a></li>
+                        <li><a class="nav-link" href="categories.html">Categories</a></li>
+                        <li><a class="nav-link" href="favorite.html">Favorites</a></li>
+                        <i class="fa fa-x nav_close"></i>
+                    </ul>
+                    <a class="btn-login" href="login.html">Login</a>
+                    <i class="fa fa-bars nav_open"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="signup-table">
+        <form class="signup-form">
+            <img src="img/logo2.png" alt="Logo" class="logo-img">
+            <h1 class="title">Create New Account</h1>
+            <h5 class="subtitle">Join us to start your learning journey.</h6>
+
+                <div>
+                    <input type="text" class="input" placeholder="Username">
+                </div>
+                <div>
+                    <input type="email" class="input" placeholder="Email">
+                </div>
+                <div>
+                    <input type="password" class="input" placeholder="Password">
+                </div>
+                <div>
+                    <input type="password" class="input" placeholder="Confirm Password">
+                </div>
+
+                <button type="submit" class="btn-signup">Sign Up</button>
+
+                <p class="login-footer">
+                    Already have an account? <a href="login.html">Login here</a>
+                </p>
+        </form>
+    </div>
+<script src="JS/script.js"></script>
+</body>
+
+
+</html>

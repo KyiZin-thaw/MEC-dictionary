@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEC Favorite Words</title>
+    <link rel="stylesheet" href="CSS/navbar.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="img/logo2.png" type="image/png">
+    <style>
+        body {
+            padding-top: 150px;
+        }
+
+        .fav {
+            max-width: 420px;
+            margin: 0 auto;
+        }
+
+        .header {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-bottom: 20px;
+            padding-left: 5px;
+        }
+
+        .word-card {
+            background: white;
+            border-radius: 20px;
+            padding: 24px;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            box-shadow: 0 8px 16px rgba(135, 135, 16, 0.04);
+            border: 2px solid #f9bb20;
+            transition: transform 0.2s;
+        }
+
+        .word-card:hover {
+            transform: translateY(-3px);
+        }
+
+        .img-box {
+            width: 60px;
+            height: 60px;
+            border-radius: 16px;
+            overflow: hidden;
+            margin-right: 20px;
+            flex-shrink: 0;
+            background: #f8f8f8;
+        }
+
+        .img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .content {
+            flex-grow: 1;
+        }
+
+        .en {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-bottom: 4px;
+        }
+
+        .trans {
+            font-size: 0.85rem;
+            color: #666;
+            line-height: 1.5;
+        }
+
+        .heart {
+            cursor: pointer;
+            color: red;
+            font-size: 1.2rem;
+        }
+
+        .footer {
+            text-align: center;
+            color: #999;
+            font-size: 0.8rem;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="navbar-title">
+                    <span class="mec">MEC</span>
+                    <span class="dict">Dictionary</span>
+                </div>
+
+                <div class="nav-menu">
+                    <ul class="nav-list">
+                        <li><a class="nav-link" href="index.html">Home</a></li>
+                        <li><a class="nav-link" href="words.html">Words</a></li>
+                        <li><a class="nav-link" href="categories.html">Categories</a></li>
+                        <li><a class="nav-link active" href="favorite.html">Favorites</a></li>
+                        <i class="fa fa-x nav_close"></i>
+                    </ul>
+                    <a class="btn-login" href="login.html">Login</a>
+                    <i class="fa fa-bars nav_open"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <div class="fav">
+        <div class="header">My Favorites</div>
+
+        <div class="word-card">
+            <div class="img-box"><img src="img/apple.png"></div>
+            <div class="content">
+                <div class="en">Apple</div>
+                <div class="trans">中：苹果 | 缅：ပန်းသီး</div>
+            </div>
+            <div class="heart">♥</div>
+        </div>
+
+        <div class="word-card">
+            <div class="img-box"><img src="img/book.png"></div>
+            <div class="content">
+                <div class="en">Book</div>
+                <div class="trans">中：书本 | 缅：စာအုပ်</div>
+            </div>
+            <div class="heart">♥</div>
+        </div>
+
+        <div class="word-card">
+            <div class="img-box"><img src="img/cat.png"></div>
+            <div class="content">
+                <div class="en">Cat</div>
+                <div class="trans">中：猫 | 缅：ကြောင်</div>
+            </div>
+            <div class="heart">♥</div>
+        </div>
+
+        <div class="footer">Keep learning, keep growing!</div>
+    </div>
+</body>
+<script src="JS/script.js"></script>
+
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEC Category</title>
+    <link rel="stylesheet" href="CSS/navbar.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="img/logo2.png" type="image/png">
+</head>
+</head>
+<style>
+    body {
+        padding-top: 76px;
+    }
+
+    .category-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .category-card {
+        background: white;
+        border-radius: 16px;
+        padding: 20px;
+        text-align: center;
+        text-decoration: none;
+        color: #333;
+        transition: transform 0.3s, box-shadow 0.3s;
+        border: 1px solid #f9bb20;
+        display: block;
+    }
+
+    .category-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .category-name {
+        font-size: 1.1rem;
+    }
+
+    .category-card i {
+        color: #ffc107;
+        margin-bottom: 1rem;
+    }
+</style>
+
+<body>
+    <header>
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="navbar-title">
+                    <span class="mec">MEC</span>
+                    <span class="dict">Dictionary</span>
+                </div>
+
+                <div class="nav-menu">
+                    <ul class="nav-list">
+                        <li><a class="nav-link" href="index.html">Home</a></li>
+                        <li><a class="nav-link" href="words.html">Words</a></li>
+                        <li><a class="nav-link active" href="categories.html">Categories</a></li>
+                        <li><a class="nav-link" href="favorite.html">Favorites</a></li>
+                        <i class="fa fa-x nav_close"></i>
+                    </ul>
+                    <a class="btn-login" href="login.html">Login</a>
+                    <i class="fa fa-bars nav_open"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <div class="container my-5">
+        <h2 class="text-left mb-3">Explore Categories</h2>
+
+        <div class="category-grid">
+            <div class="category-card">
+                <i class="fa-solid fa-landmark-dome fa-3x"></i>
+                <div class="category-name">Politics</div>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-chart-line fa-3x"></i>
+                <div class="category-name">Economy</div>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-handshake fa-3x"></i>
+                <div class="category-name">Diplomacy</div>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-gavel fa-3x"></i>
+                <div class="category-name">Law</div>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-shield-halved fa-3x"></i>
+                <div class="category-name">Military</div>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-industry fa-3x"></i>
+                <div class="category-name">Industry</div>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-tractor fa-3x"></i>
+                <div class="category-name">Agriculture</div>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-computer fa-3x"></i>
+                <div class="category-name">Science & Tech</div>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-palette fa-3x"></i>
+                <div class="category-name">Culture & Arts</div>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-graduation-cap fa-3x"></i>
+                <div class="category-name">Education</div>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-truck-fast fa-3x"></i>
+                <div class="category-name">Transportation</div>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-radio fa-3x"></i>
+                <div class="category-name">Media</div>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-stethoscope fa-3x"></i>
+                <div class="category-name">Health & Medicine</div>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-person-swimming fa-3x"></i>
+                <div class="category-name">Sports</div>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-users-line fa-3x"></i>
+                <div class="category-name">Ethnicity</div>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-hand-holding-heart fa-3x"></i>
+                <div class="category-name">Religion</div>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-tree fa-3x"></i>
+                <div class="category-name">Nature</div>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-house fa-3x"></i>
+                <div class="category-name">Home Life</div>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-plane fa-3x"></i>
+                <div class="category-name">Travel</div>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-paw fa-3x"></i>
+                <div class="category-name">Animals</div>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-seedling fa-3x"></i>
+                <div class="category-name">Plants</div>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-ban-smoking fa-3x"></i>
+                <div class="category-name">Anti-Drug</div>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+<script src="JS/script.js"></script>
+
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEC Word Learning</title>
+    <link rel="stylesheet" href="CSS/navbar.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="icon" href="img/logo2.png" type="image/png">
+</head>
+
+<style>
+    body {
+        padding-top: 120px;
+    }
+
+    .title {
+        text-align: center;
+        color: #88959a;
+        font-weight: bold;
+        margin-bottom: 10px;
+        font-size: 0.9rem;
+    }
+
+    .swiper-container {
+        max-width: 340px;
+        margin: 10px auto;
+    }
+
+    .swiper {
+        width: 100%;
+        padding-bottom: 20px;
+        overflow: visible;
+    }
+
+    .swiper-slide {
+        background: white;
+        border-radius: 35px;
+        padding: 40px 35px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        box-sizing: border-box;
+    }
+
+    .img {
+        width: 160px;
+        height: 160px;
+        border-radius: 30px;
+        object-fit: cover;
+        margin-bottom: 25px;
+    }
+
+    .word-title {
+        font-size: 2.5rem;
+        font-weight: 800;
+        color: #2d3436;
+        margin-bottom: 20px;
+    }
+
+    .box {
+        width: 90%;
+        margin: 0 auto;
+        background: #fffdf0;
+        border-radius: 20px;
+        padding: 18px;
+        border: 1px solid #ffeaa7;
+    }
+
+    .row {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-bottom: 5px;
+    }
+
+    .label {
+        color: #f9bb20;
+        font-weight: bold;
+        width: 50px;
+        font-size: 0.8rem;
+    }
+
+    .content {
+        color: #2d3436;
+        font-size: 0.95rem;
+    }
+
+    .footer {
+        text-align: center;
+        color: #b2bec3;
+        font-size: 0.85rem;
+        margin-top: 15px;
+    }
+
+    @media (max-width: 900px) {
+        .swiper-container {
+            overflow: hidden;
+        }
+    }
+</style>
+
+
+<body>
+    <header>
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="navbar-title">
+                    <span class="mec">MEC</span>
+                    <span class="dict">Dictionary</span>
+                </div>
+
+                <div class="nav-menu">
+                    <ul class="nav-list">
+                        <li><a class="nav-link" href="index.html">Home</a></li>
+                        <li><a class="nav-link active" href="words.html">Words</a></li>
+                        <li><a class="nav-link" href="categories.html">Categories</a></li>
+                        <li><a class="nav-link" href="favorite.html">Favorites</a></li>
+                        <i class="fa fa-x nav_close"></i>
+                    </ul>
+                    <a class="btn-login" href="login.html">Login</a>
+                    <i class="fa fa-bars nav_open"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="title">Word 1 / 5</div>
+
+    <div class="swiper-container">
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="img/apple.png" class="img">
+                    <div class="word-title">Apple</div>
+                    <div class="box">
+                        <div class="row"><span class="label">Chinese</span><span class="content">苹果</span></div>
+                        <div class="row"><span class="label">Myanmar</span><span class="content">ပန်းသီး</span></div>
+                    </div>
+                </div>
+                <div class="swiper-slide"><img src="img/book.png" class="img">
+                    <div class="word-title">Book</div>
+                    <div class="box">
+                        <div class="row"><span class="label">Chinese</span><span class="content">书本</span></div>
+                        <div class="row"><span class="label">Myanmar</span><span class="content">စာအုပ်</span></div>
+                    </div>
+                </div>
+                <div class="swiper-slide"><img src="img/cat.png" class="img">
+                    <div class="word-title">Cat</div>
+                    <div class="box">
+                        <div class="row"><span class="label">Chinese</span><span class="content">猫</span></div>
+                        <div class="row"><span class="label">Myanmar</span><span class="content">ကြောင်</span></div>
+                    </div>
+                </div>
+                <div class="swiper-slide"><img src="img/dog.png" class="img">
+                    <div class="word-title">Dog</div>
+                    <div class="box">
+                        <div class="row"><span class="label">Chinese</span><span class="content">狗</span></div>
+                        <div class="row"><span class="label">Myanmar</span><span class="content">ခွေး</span></div>
+                    </div>
+                </div>
+                <div class="swiper-slide"><img src="/img/fish.png" class="img">
+                    <div class="word-title">Fish</div>
+                    <div class="box">
+                        <div class="row"><span class="label">Chinese</span><span class="content">鱼</span></div>
+                        <div class="row"><span class="label">Myanmar</span><span class="content">ငါး</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+    </div>
+
+    <div class="footer">Swipe to continue your learning journey</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            effect: "cards",
+            grabCursor: true,
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+        });
+    </script>
+
+</body>
+<script src="JS/script.js"></script>
+
+</html>

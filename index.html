@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About MEC Dictionary</title>
+    <link rel="stylesheet" href="CSS/navbar.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="img/logo2.png" type="image/png">
+</head>
+<style>
+    /* index */
+    .about {
+        padding: 20px;
+    }
+
+    .about-title {
+        color: #f9bb20;
+    }
+
+    .about-section {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 50px;
+        margin: 35px;
+    }
+
+    .about-image {
+        margin-top: 20px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .about-image img {
+        max-width: 70%;
+        border-radius: 8px;
+        box-shadow: 0 1px 10px #f9bb20;
+    }
+
+    .language-list {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        margin: 50px auto;
+        max-width: 1200px;
+    }
+
+    .lang-card {
+        background: #fff;
+        padding: 30px;
+        border-radius: 10px;
+        text-align: center;
+        box-shadow: 0 2px 10px #f9bb20;
+        transition: 0.3s;
+    }
+
+    .lang-card:hover {
+        border-color: #f9bb20;
+        transform: translateY(-10px);
+    }
+
+    .feedback-box {
+        max-width: 800px;
+        margin: 50px auto;
+        background: #fff;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 2px 10px #f9bb20;
+    }
+
+    .btn-main {
+        padding: 12px 25px;
+        background: #f9bb20;
+        color: white;
+        border-radius: 5px;
+        font-weight: bold;
+        border: none;
+        cursor: pointer;
+        text-decoration: none;
+    }
+
+    .input-box {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        box-sizing: border-box;
+        font-size: 16px;
+    }
+
+    @media (max-width: 900px) {
+        .about-section {
+            grid-template-columns: 1fr;
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .language-list {
+            padding: 20px;
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+
+        .feedback-box {
+            margin: 20px 15px;
+            padding: 15px;
+        }
+    }
+</style>
+
+<body>
+    <header>
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="navbar-title">
+                    <span class="mec">MEC</span>
+                    <span class="dict">Dictionary</span>
+                </div>
+
+                <div class="nav-menu">
+                    <ul class="nav-list">
+                        <li><a class="nav-link active" href="index.html">Home</a></li>
+                        <li><a class="nav-link" href="words.html">Words</a></li>
+                        <li><a class="nav-link" href="categories.html">Categories</a></li>
+                        <li><a class="nav-link" href="favorite.html">Favorites</a></li>
+                        <i class="fa fa-x nav_close"></i>
+                    </ul>
+                    <a class="btn-login" href="login.html">Login</a>
+                    <i class="fa fa-bars nav_open"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="about">
+            <div class="about-section">
+                <div class="about-text">
+                    <h1>About</h1>
+                    <h1 class="about-title">MEC Dictionary</h1>
+                    <p>MEC Dictionary is the tri-lingual resource made for every learner and professional navigating
+                        Myanmar, English, and Chinese. We know how challenging it can be to find
+                        accurate,easy-to-understand translations for daily life, work, or travel — so we built this tool
+                        to take the stress out of cross-language communication. With clear definitions, common phrases,
+                        and practical examples, we're here to help you learn, connect, and thrive across three
+                        languages, one word at a time.</p>
+                    <a href="signup.html" class="btn-main">Get Started</a>
+                </div>
+                <div class="about-image">
+                    <img src="img/logo2.png" alt="About MEC">
+                </div>
+            </div>
+        </div>
+
+        <div class="language-list">
+            <div class="lang-card">
+                <img src="https://flagcdn.com/w80/mm.png" width="60" alt="Myanmar">
+                <h3>Myanmar</h3>
+                <p><i class="fa-solid fa-book-open"></i> 15,000+ words</p>
+            </div>
+            <div class="lang-card">
+                <img src="https://flagcdn.com/w80/gb.png" width="60" alt="UK">
+                <h3>English</h3>
+                <p><i class="fa-solid fa-book-open"></i> 25,000+ words</p>
+            </div>
+            <div class="lang-card">
+                <img src="https://flagcdn.com/w80/cn.png" width="60" alt="China">
+                <h3>Chinese</h3>
+                <p><i class="fa-solid fa-book-open"></i> 20,000+ words</p>
+            </div>
+        </div>
+
+        <div class="feedback-box">
+            <h3>Get in Touch / Share Feedback</h3>
+            <p>We value your input! Let us know how we can improve.</p>
+            <form>
+                <label>Your Message</label>
+                <textarea class="input-box" rows="4" placeholder="How can we improve MEC Dictionary?"></textarea>
+                <button type="submit" class="btn-main">Submit</button>
+            </form>
+        </div>
+    </main>
+
+
+
+    <footer class="footer">
+        <p>&copy; 2026 MEC Dictionary. All rights reserved.</p>
+    </footer>
+
+
+</body>
+<script src="JS/script.js"></script>
+
+</html>
